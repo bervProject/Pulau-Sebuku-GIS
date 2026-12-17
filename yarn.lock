@@ -5775,7 +5775,7 @@ __metadata:
     vite: "npm:^8.4.4"
     vitest: "npm:^5.1.2"
     vue: "npm:^3.5.47"
-    vue-router: "npm:^5.4.0"
+    vue-router: "npm:^5.7.2"
   languageName: unknown
   linkType: soft
 
@@ -6018,7 +6018,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-router@npm:^5.4.0":
+"vue-router@npm:^5.7.2":
   version: 5.7.2
   resolution: "vue-router@npm:5.7.2"
   dependencies:
