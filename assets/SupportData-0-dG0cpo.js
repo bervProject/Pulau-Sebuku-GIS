@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./index-Q_0J0XAL.js";var i={},a={class:`section`},o=r(i,[[`render`,function(r,i){return e(),n(`section`,a,[...i[0]||=[t(`div`,{class:`container`},[t(`div`,{class:`card`},[t(`div`,{class:`card-content`},`Currently Under Maintainance`)])],-1)]])}]]);export{o as default};
